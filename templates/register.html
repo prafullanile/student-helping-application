@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="page-title text-center fade-in">📝 Register</h2>
+
+<div class="premium-form-card fade-in" style="max-width: 500px; margin: auto;">
+
+<form method="post">
+
+    <label class="premium-label">Full Name</label>
+    <input type="text" name="name" class="premium-input" placeholder="Your name" required>
+
+    <label class="premium-label mt-3">Email</label>
+    <input type="email" name="email" class="premium-input" placeholder="Your email" required>
+
+    <label class="premium-label mt-3">Password</label>
+    <input type="password" name="password" class="premium-input" placeholder="Create password" required>
+
+    <label class="premium-label mt-3">Role</label>
+    <select name="role" class="premium-input">
+        <option value="student">Student</option>
+        <option value="admin">Admin</option>
+    </select>
+
+    <button class="btn-premium mt-4">Create Account</button>
+
+</form>
+
+</div>
+
+{% endblock %}

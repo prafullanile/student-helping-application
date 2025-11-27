@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="page-title fade-in">🏆 Upload Certificate</h2>
+
+<div class="premium-form-card fade-in">
+<form method="post" enctype="multipart/form-data">
+
+    <label class="premium-label">Certificate Name</label>
+    <input type="text" name="certificate_name" class="premium-input" placeholder="Ex: Python Essentials" required>
+
+    <label class="premium-label mt-3">Issued Date</label>
+    <input type="date" name="issued_date" class="premium-input">
+
+    <label class="premium-label mt-3">Certificate URL (Optional)</label>
+    <input type="url" name="certificate_url" class="premium-input" placeholder="https://...">
+
+    <label class="premium-label mt-3">Or Upload File</label>
+    <input type="file" name="file" class="premium-file" accept=".pdf,.png,.jpg,.jpeg">
+
+    <button class="btn-premium mt-4">Save Certificate</button>
+
+</form>
+</div>
+
+{% endblock %}

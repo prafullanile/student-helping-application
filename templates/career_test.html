@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="page-title fade-in">🤖 AI Career Recommendation Test</h2>
+
+<div class="premium-form-card fade-in">
+<form method="post">
+
+    <label class="premium-label">Your Interests</label>
+    <div class="row">
+        {% for i in ["Coding", "Math", "Design", "Cloud", "Security", "Automation", "Finance"] %}
+        <div class="col-md-4">
+            <input type="checkbox" name="interests" value="{{ i }}"> {{ i }}
+        </div>
+        {% endfor %}
+    </div>
+
+    <label class="premium-label mt-3">Your Skills</label>
+    <div class="row">
+        {% for s in ["Problem Solving", "Creativity", "Logical Thinking", "Communication", "Leadership"] %}
+        <div class="col-md-4">
+            <input type="checkbox" name="skills" value="{{ s }}"> {{ s }}
+        </div>
+        {% endfor %}
+    </div>
+
+    <label class="premium-label mt-4">Favorite Subject</label>
+    <select name="subject" class="premium-input">
+        <option value="Math">Math</option>
+        <option value="Computer">Computer Science</option>
+        <option value="Art">Art</option>
+        <option value="Science">Science</option>
+    </select>
+
+    <label class="premium-label mt-3">Work Preference</label>
+    <select name="work_preference" class="premium-input">
+        <option>Team Work</option>
+        <option>Solo</option>
+    </select>
+
+    <label class="premium-label mt-3">Experience Level</label>
+    <select name="experience" class="premium-input">
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+    </select>
+
+    <button class="btn-premium mt-4">Get Recommendation</button>
+
+</form>
+</div>
+
+{% endblock %}

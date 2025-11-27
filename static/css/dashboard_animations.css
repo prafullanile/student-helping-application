@@ -1,0 +1,37 @@
+/* ---------- ANIMATED BACKGROUND BLOBS ---------- */
+.dashboard-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.blob {
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    background: radial-gradient(circle at 30% 30%, #8b5cf6, #ec4899);
+    filter: blur(120px);
+    opacity: 0.65;
+    animation: moveBlobs 18s infinite alternate ease-in-out;
+    border-radius: 50%;
+}
+
+.blob2 {
+    background: radial-gradient(circle at 70% 70%, #22d3ee, #3b82f6);
+    animation-delay: 4s;
+}
+
+.blob3 {
+    background: radial-gradient(circle at 50% 50%, #ec4899, #f43f5e);
+    animation-delay: 8s;
+}
+
+@keyframes moveBlobs {
+    0% { transform: translate(-20%, -10%) scale(1); }
+    50% { transform: translate(30%, 20%) scale(1.3); }
+    100% { transform: translate(-10%, 40%) scale(1.1); }
+}

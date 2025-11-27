@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- ✅ Animated Background -->
+<div class="dashboard-bg">
+    <div class="blob"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+</div>
+
+<div class="row g-4 fade-in" style="position: relative; z-index: 10;">
+
+    <div class="col-md-4">
+        <div class="card-premium text-center">
+            <div class="icon">📘</div>
+            <h5>Notes</h5>
+            <p class="display-6">{{ notes_count }}</p>
+            <a href="{{ url_for('notes_list') }}" class="btn-main">View Notes</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card-premium text-center">
+            <div class="icon">🌐</div>
+            <h5>Resources</h5>
+            <p class="display-6">{{ resources_count }}</p>
+            <a href="{{ url_for('resources') }}" class="btn-main">Open Resources</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card-premium text-center">
+            <div class="icon">🏆</div>
+            <h5>Certificates</h5>
+            <p class="display-6">{{ cert_count }}</p>
+            <a href="{{ url_for('certificates') }}" class="btn-main">View Certificates</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+    <div class="card-premium text-center">
+        <div class="icon">🗺️</div>
+        <h5>Roadmaps</h5>
+        <p class="display-6">{{ roadmap_count }}</p>
+        <a href="{{ url_for('roadmap_list') }}" class="btn-main">View Roadmaps</a>
+    </div>
+</div>
+
+    <div class="col-md-4">
+    <div class="card-premium text-center">
+        <div class="icon">🤖</div>
+        <h5>AI Career Advisor</h5>
+        <p class="display-6">AI</p>
+        <a href="{{ url_for('career_test') }}" class="btn-main">Start Test</a>
+    </div>
+</div>
+
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="page-title fade-in">🛠 Add New Roadmap</h2>
+
+<div class="premium-form-card fade-in">
+<form method="post">
+
+    <label class="premium-label">Title</label>
+    <input type="text" name="title" class="premium-input" required>
+
+    <label class="premium-label mt-3">Category</label>
+    <input type="text" name="category" class="premium-input">
+
+    <label class="premium-label mt-3">Description</label>
+    <textarea name="description" class="premium-textarea"></textarea>
+
+    <label class="premium-label mt-3">Steps</label>
+    <div id="steps-box">
+        <input type="text" name="steps[]" class="premium-input mb-2" placeholder="Step 1">
+    </div>
+    <button type="button" onclick="addStep()" class="btn-soft mt-2">+ Add Step</button>
+
+    <label class="premium-label mt-3">Resource Links</label>
+    <div id="links-box">
+        <input type="text" name="links[]" class="premium-input mb-2" placeholder="https://...">
+    </div>
+    <button type="button" onclick="addLink()" class="btn-soft mt-2">+ Add Link</button>
+
+    <button class="btn-premium mt-4">Save Roadmap</button>
+
+</form>
+</div>
+
+<script>
+function addStep() {
+    document.getElementById("steps-box")
+        .insertAdjacentHTML("beforeend",
+        '<input type="text" name="steps[]" class="premium-input mb-2" placeholder="More steps">');
+}
+function addLink() {
+    document.getElementById("links-box")
+        .insertAdjacentHTML("beforeend",
+        '<input type="text" name="links[]" class="premium-input mb-2" placeholder="https://...">');
+}
+</script>
+
+{% endblock %}

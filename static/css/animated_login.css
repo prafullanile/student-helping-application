@@ -1,0 +1,130 @@
+/* ---------------- GOOGLE FONTS ---------------- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ---------------- BACKGROUND ANIMATION ---------------- */
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(120deg, #1a1c2c, #2b3566, #1a1c2c);
+    background-size: 300% 300%;
+    animation: bgMove 12s infinite ease-in-out;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ---------------- GLASS CONTAINER ---------------- */
+.login-glass {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
+    padding: 40px;
+    width: 430px;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    animation: slideUp 0.9s ease forwards;
+    opacity: 0;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------- TITLE ---------------- */
+.login-title {
+    background: linear-gradient(90deg, #22d3ee, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* ---------------- FLOATING LABEL INPUTS ---------------- */
+.input-box {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.28);
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #ec4899;
+    box-shadow: 0 0 10px rgba(236, 72, 153, 0.3);
+}
+
+.input-box label {
+    position: absolute;
+    top: 14px;
+    left: 15px;
+    color: #cbd5e1;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.input-box input:focus ~ label,
+.input-box input:not(:placeholder-shown) ~ label {
+    top: -10px;
+    left: 10px;
+    font-size: 0.85rem;
+    color: #ec4899;
+    background: rgba(0,0,0,0.4);
+    padding: 0px 6px;
+    border-radius: 8px;
+}
+
+/* ---------------- LOGIN BUTTON ---------------- */
+.btn-animated {
+    width: 100%;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(90deg, #8b5cf6, #ec4899);
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(139,92,246,0.4);
+}
+
+.btn-animated:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(236,72,153,0.45);
+}
+
+/* ---------------- REGISTER LINK ---------------- */
+.register-link {
+    color: #22d3ee;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    color: #ec4899;
+}
+
+/* Fix input field visibility */
+input, textarea, select {
+    background: rgba(0, 0, 0, 0.35) !important;     /* dark glass */
+    color: #ffffff !important;                      /* white text */
+    border: 1px solid rgba(255,255,255,0.3) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #d1d5db !important;   /* light gray placeholder */
+}

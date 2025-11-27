@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="page-title fade-in">🎯 Your Ideal Career: <span style="color:#6cbaff">{{ result.career }}</span></h2>
+
+<div class="premium-form-card fade-in">
+    <h4>Why This Career Fits You:</h4>
+
+    <p>Your interests and skills align strongly with the role of <b>{{ result.career }}</b>.</p>
+
+    <h4 class="mt-4">Recommended Roadmap:</h4>
+
+    <ul>
+        {% if result.career == "Web Developer" %}
+        <li>HTML + CSS</li>
+        <li>JavaScript</li>
+        <li>Frontend Frameworks (React)</li>
+        <li>Backend (Node.js / Django)</li>
+        <li>Projects</li>
+
+        {% elif result.career == "AI/ML Engineer" %}
+        <li>Python</li>
+        <li>Math & Statistics</li>
+        <li>Machine Learning</li>
+        <li>Deep Learning</li>
+        <li>AI Projects</li>
+
+        {% elif result.career == "Data Scientist" %}
+        <li>Python</li>
+        <li>Pandas, NumPy</li>
+        <li>Statistics</li>
+        <li>ML Models</li>
+        <li>Data Visualization</li>
+
+        {% endif %}
+    </ul>
+
+    <a href="{{ url_for('roadmap_list') }}" class="btn-main mt-3">See Full Roadmaps</a>
+</div>
+
+{% endblock %}

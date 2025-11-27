@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3 class="fade-in">Notes</h3>
+
+{% if is_admin() %}
+<a class="btn btn-success mb-3 fade-in" href="{{ url_for('upload_notes') }}">+ Upload Note</a>
+{% endif %}
+
+<form class="d-flex mb-4 fade-in" method="get">
+    <input type="search" name="q" class="form-control me-2" placeholder="Search notes..." value="{{ q }}">
+    <button class="btn btn-outline-primary">Search</button>
+</form>
+
+<div class="fade-in">
+
+    {% for n in notes %}
+    <div class="list-group-item">
+
+        <h5>{{ n.title }}</h5>
+        <p>{{ n.description }}</p>
+
+        <a class="btn btn-primary btn-sm mt-2"
+           href="{{ url_for('download_note', note_id=n._id) }}">
+            Download
+        </a>
+
+        {% if is_admin() %}
+        <form action="{{ url_for('delete_note', note_id=n._id) }}" method="post" class="mt-2">
+            <button class="btn btn-danger btn-sm">Delete</button>
+        </form>
+        {% endif %}
+
+    </div>
+    {% endfor %}
+
+    {% if not notes %}
+    <div class="alert alert-info">No notes available.</div>
+    {% endif %}
+
+</div>
+
+{% endblock %}

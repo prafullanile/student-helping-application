@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="page-title fade-in">🌐 Add New Resource</h2>
+
+<div class="premium-form-card fade-in">
+
+<form method="post">
+
+    <label class="premium-label">Resource Title</label>
+    <input type="text" name="title" class="premium-input" placeholder="Ex: Web Development Basics" required>
+
+    <label class="premium-label mt-3">URL</label>
+    <input type="url" name="link" class="premium-input" placeholder="https://..." required>
+
+    <label class="premium-label mt-3">Category</label>
+    <input type="text" name="category" class="premium-input" placeholder="Ex: Programming">
+
+    <button class="btn-premium mt-4">Add Resource</button>
+
+</form>
+
+</div>
+
+{% endblock %}

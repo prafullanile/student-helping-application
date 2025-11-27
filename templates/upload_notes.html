@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="page-title fade-in">📘 Upload New Note</h2>
+
+<div class="upload-card fade-in">
+
+    <form method="post" enctype="multipart/form-data">
+
+        <!-- Title -->
+        <label class="premium-label">Title</label>
+        <input type="text" name="title" class="premium-input" placeholder="Enter note title..." required>
+
+        <!-- Subject -->
+        <label class="premium-label mt-3">Subject</label>
+        <input type="text" name="subject" class="premium-input" placeholder="Enter subject..." required>
+
+        <!-- Description -->
+        <label class="premium-label mt-3">Description</label>
+        <textarea name="description" class="premium-textarea" placeholder="Short description..."></textarea>
+
+        <!-- File -->
+        <label class="premium-label mt-3">Upload PDF</label>
+        <input type="file" name="file" class="premium-file" required>
+
+        <button class="btn-premium mt-4">Upload</button>
+
+    </form>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="page-title text-center fade-in">🔐 Login</h2>
+
+<div class="premium-form-card fade-in" style="max-width: 500px; margin: auto;">
+
+<form method="post">
+
+    <label class="premium-label">Email</label>
+    <input type="email" name="email" class="premium-input" placeholder="Enter email" required>
+
+    <label class="premium-label mt-3">Password</label>
+    <input type="password" name="password" class="premium-input" placeholder="Enter password" required>
+
+    <button class="btn-premium mt-4">Login</button>
+
+</form>
+
+</div>
+
+{% endblock %}

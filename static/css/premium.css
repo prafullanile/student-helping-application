@@ -1,0 +1,319 @@
+/* ------------------------- GOOGLE FONTS --------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700;800&display=swap');
+
+/* ------------------------- GLOBAL --------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1a1c2c, #222a48, #2b3566);
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* ------------------------- NAVBAR --------------------------- */
+.navbar {
+    background: rgba(255, 255, 255, 0.08) !important;
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.navbar-brand {
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 1.7rem;
+    background: linear-gradient(90deg, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #cbd5e1 !important;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ec4899 !important;
+    transform: translateY(-2px);
+}
+
+/* ------------------------- GLASS CARDS --------------------------- */
+.card-premium {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 30px;
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    transition: 0.35s ease;
+}
+
+.card-premium:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.55);
+}
+
+/* ------------------------- ICONS --------------------------- */
+.icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+    background: linear-gradient(45deg, #ec4899, #8b5cf6, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ------------------------- BUTTONS --------------------------- */
+.btn-main {
+    background: linear-gradient(90deg, #8b5cf6, #ec4899);
+    padding: 10px 20px;
+    border-radius: 14px;
+    color: white;
+    border: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 22px rgba(236,72,153,0.3);
+}
+
+.btn-main:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(139,92,246,0.4);
+}
+
+.btn-soft {
+    background: rgba(139, 92, 246, 0.2);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #c4b5fd;
+    transition: 0.3s;
+}
+
+.btn-soft:hover {
+    background: rgba(139, 92, 246, 0.35);
+}
+
+/* ------------------------- LIST ITEMS --------------------------- */
+.list-group-item {
+    background: rgba(255,255,255,0.08);
+    padding: 22px;
+    border-radius: 18px !important;
+    border: 1px solid rgba(255,255,255,0.12);
+    margin-bottom: 12px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
+}
+
+.list-group-item:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+}
+
+/* ------------------------- FORMS --------------------------- */
+input, textarea, select {
+    background: rgba(255,255,255,0.12) !important;
+    color: #f1f5f9 !important;
+    border-radius: 14px !important;
+    padding: 14px !important;
+    border: 1px solid rgba(255,255,255,0.25) !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #ec4899 !important;
+    box-shadow: 0 0 0 3px rgba(236,72,153,0.3) !important;
+}
+
+/* ------------------------- HEADINGS --------------------------- */
+h3 {
+    font-weight: 700;
+    font-size: 1.9rem;
+    background: linear-gradient(90deg, #22d3ee, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ------------------------- ANIMATION --------------------------- */
+.fade-in {
+    animation: fadeIn 0.7s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+main * {
+    color: #ffffff !important;
+}
+
+/* Fix input field visibility */
+input, textarea, select {
+    background: rgba(0, 0, 0, 0.35) !important;     /* dark glass */
+    color: #ffffff !important;                      /* white text */
+    border: 1px solid rgba(255,255,255,0.3) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #d1d5db !important;   /* light gray placeholder */
+}
+
+.btn-danger {
+    background: #dc2626;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+}
+/* Page Title */
+.page-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #6cbaff;
+    margin-bottom: 20px;
+}
+
+/* Upload Card */
+.upload-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Labels */
+.premium-label {
+    font-size: 1rem;
+    color: #e6e6e6;
+    font-weight: 500;
+    margin-bottom: 6px;
+    display: block;
+}
+
+/* Inputs */
+.premium-input,
+.premium-textarea,
+.premium-file {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.12);
+    color: white;
+    transition: 0.2s;
+}
+
+.premium-input:focus,
+.premium-textarea:focus {
+    border-color: #6cbaff;
+    box-shadow: 0px 0px 10px rgba(108,186,255,0.6);
+}
+
+/* Textarea */
+.premium-textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* File Input */
+.premium-file {
+    background: rgba(255,255,255,0.1);
+}
+
+/* Submit Button */
+.btn-premium {
+    background: linear-gradient(135deg, #61d680, #2eb872);
+    color: white;
+    font-size: 1.1rem;
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-premium:hover {
+    box-shadow: 0px 8px 20px rgba(46,184,114,0.5);
+    transform: translateY(-2px);
+}
+
+/* ✅ Global Premium Form Inputs */
+.premium-input,
+.premium-textarea,
+.premium-file {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.1);
+    color: white;
+    transition: 0.25s ease-in-out;
+}
+
+.premium-input::placeholder,
+.premium-textarea::placeholder {
+    color: #ccc;
+}
+
+.premium-input:focus,
+.premium-textarea:focus {
+    border-color: #6cbaff;
+    box-shadow: 0px 0px 10px rgba(108,186,255,0.7);
+}
+
+/* ✅ Labels */
+.premium-label {
+    color: #e6e6e6;
+    font-weight: 500;
+    margin-bottom: 6px;
+    display: block;
+    font-size: 0.95rem;
+}
+
+/* ✅ Card Wrapper */
+.premium-form-card {
+    background: rgba(255,255,255,0.08);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.4);
+    backdrop-filter: blur(12px);
+}
+
+/* ✅ Submit Button */
+.btn-premium {
+    background: linear-gradient(135deg, #6a5af9, #d66efd);
+    color: white;
+    font-size: 1.1rem;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.btn-premium:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 20px rgba(214,110,253,0.5);
+}
+
+/* ✅ Page Title */
+.page-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #6cbaff;
+    margin-bottom: 25px;
+}
+

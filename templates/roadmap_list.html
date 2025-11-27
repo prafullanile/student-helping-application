@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="page-title fade-in">📍 Learning Roadmaps</h2>
+
+{% if is_admin() %}
+<a href="{{ url_for('add_roadmap') }}" class="btn-premium mb-3">+ Add New Roadmap</a>
+{% endif %}
+
+<div class="row fade-in">
+
+    {% for r in roadmaps %}
+    <div class="col-md-4 mb-4">
+        <div class="premium-form-card">
+
+            <h4>{{ r.title }}</h4>
+            <p>{{ r.description }}</p>
+
+            <a href="{{ url_for('view_roadmap', roadmap_id=r._id) }}"
+               class="btn-main mt-2">View Roadmap</a>
+
+            {% if is_admin() %}
+            <form method="post" action="{{ url_for('delete_roadmap', roadmap_id=r._id) }}" class="mt-2">
+                <button class="btn btn-danger btn-sm">Delete</button>
+            </form>
+            {% endif %}
+        </div>
+    </div>
+    {% endfor %}
+
+</div>
+
+{% endblock %}
